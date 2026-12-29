@@ -2,6 +2,8 @@
 
 **Data Engineer | Data Warehouse Developer at TELUS International | Noida, India**
 
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
+
 Data engineer with 6+ years of experience building cloud data pipelines, data warehouses and analytics products across marketing, sales, finance, security, gaming and telecom domains.
 
 - 🔭 Currently: Data Warehouse Developer at **TELUS International** (Jun 2024 – present), building pipelines for Marketing, Sales, Finance and Security teams — 25+ pipelines delivered.
@@ -10,6 +12,8 @@ Data engineer with 6+ years of experience building cloud data pipelines, data wa
 - 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/rajat-sahu-484329b1)
 
 ## 🛠️ Skills
+
+`GCP` `AWS` `Python` `SQL` `dbt` `Apache Airflow` `Serverless Pipelines` `Data Warehousing` `BigQuery` `ETL/ELT` `Data Modelling` `Tableau` `Machine Learning` `MySQL` `SQL Server` `Oracle` `Shell Scripting`
 
 - **Cloud & Data Platforms:** GCP, AWS, serverless pipelines, data warehousing
 - **Languages & Tools:** Python, SQL, dbt, Airflow, Shell scripting
@@ -31,9 +35,10 @@ Data engineer with 6+ years of experience building cloud data pipelines, data wa
 
 ## 📌 Selected projects
 
+- ⭐ **[GCP Serverless Data Pipeline](https://github.com/Rajat111062/gcp-serverless-data-pipeline)** — serverless cloud data pipeline on GCP/AWS with Python, SQL, dbt and Airflow: client requirement → POC → architecture → delivery, with Mermaid architecture diagram and generic DAG/dbt/SQL examples.
 - [Supervised Classification Analysis](https://github.com/Rajat111062/Supervised-Classification-Analysis) — classification modelling in Python/Jupyter.
-- [Churn Analysis on 130K Users](https://github.com/Rajat111062/Churn-Analysis-on130K-User-s) — churn analysis at scale.
 - [Machine Learning](https://github.com/Rajat111062/Machine_Learning) — machine-learning experiments and notebooks.
+- [Supervised Learning Project](https://github.com/Rajat111062/Supervised_Learning_Project) — regression modelling with hyperparameter tuning.
 - [Case Studies](https://github.com/Rajat111062/Case-Studies) — analytical case studies.
 
 ---
