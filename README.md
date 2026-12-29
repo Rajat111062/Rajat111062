@@ -1,36 +1,41 @@
-## Hi there, I am Rajat Sahu!<img height="60" width="60" src="hi.gif" />
-<i>I am a Data Analyst</b>.</i>
-<i>
-  
-<img align="right" height="250" width="350" src="typing_man.gif" />
-<br>
-<ul>
-        <li>🔭 DataScience, DescriptiveAnalysis, DiagnosticAnalytics, PredictiveModelling, DataCleansing,ProductAnalysis.. </li>
-        <li>💼 Currently Working as Data Analyst in Data Science Team at Witzeal Technologies Private Limited</li>
-        <li>🤔 Areas of Interest: Google Analytics, Predictive Analytics, Data Reporting and interpretation, Python (Programming Language), Machine Learning, Data Visualization, Linux, Bash Shell Scripting, Relational Databases- MySql-Sql-Oracle, Statistical Data Analysis, Case Study writing and solution.
-</li>
-        <li>💬 Ask me about anything</li>
-        <li>📫 You can reach me via <a target="_blank" href="https://www.linkedin.com/in/rajat-sahu-484329b1">LinkedIn</a>.</li>
-      </ul>
-</i>
-<br/>
+# Hi, I'm Rajat Sahu 👋
 
+**Data Engineer | Data Warehouse Developer at TELUS International | Noida, India**
 
-<div align="center">
+Data engineer with 6+ years of experience building cloud data pipelines, data warehouses and analytics products across marketing, sales, finance, security, gaming and telecom domains.
 
-## Top Languages
-<a href="https://github.com/Rajat111062">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajat111062&theme=tokyonight&layout=compact">
-</a>
- </div>
+- 🔭 Currently: Data Warehouse Developer at **TELUS International** (Jun 2024 – present), building pipelines for Marketing, Sales, Finance and Security teams — 25+ pipelines delivered.
+- ☁️ Previously delivered AWS-based data solutions for a Canada-based client at Pisoftek, improving performance by 40%+.
+- 🎮 At Witzeal, worked across 4 products and delivered 150+ reports; earlier built data products at U2opia.
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/rajat-sahu-484329b1)
 
-<div align="center">
+## 🛠️ Skills
 
-## Follow Me At
-<a href="https://www.linkedin.com/in/rajat-sahu-484329b1/"><img height="32" width="32" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href=""><img height="32" width="32" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/768px-Instagram_logo_2016.svg.png" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href=""><img height="32" width="32" src="https://1000logos.net/wp-content/uploads/2017/06/Twitter-Logo.png" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-</div>
-<div align="center">
-<b>❤️ Thank you for visiting my Github Profile ❤️</b>
-</div>
+- **Cloud & Data Platforms:** GCP, AWS, serverless pipelines, data warehousing
+- **Languages & Tools:** Python, SQL, dbt, Airflow, Shell scripting
+- **Analytics:** Data modelling, reporting, predictive modelling, machine learning, data visualisation (Tableau)
+- **Databases:** MySQL, SQL Server, Oracle
+
+## 💼 Experience highlights
+
+- **TELUS International** — Data Warehouse Developer (Jun 2024 – present): 25+ pipelines supporting Marketing, Sales, Finance and Security.
+- **Pisoftek** — AWS data solutions for a Canada-based client, with 40%+ performance improvement.
+- **Witzeal Technologies** — Data analytics across 4 products; 150+ reports delivered.
+- **U2opia** — Product data and analytics.
+
+## 🏆 Awards
+
+- TELUS International: Best Employee and Kudos awards
+- Witzeal: Best Team award
+- U2opia: Best award
+
+## 📌 Selected projects
+
+- [Supervised Classification Analysis](https://github.com/Rajat111062/Supervised-Classification-Analysis) — classification modelling in Python/Jupyter.
+- [Churn Analysis on 130K Users](https://github.com/Rajat111062/Churn-Analysis-on130K-User-s) — churn analysis at scale.
+- [Machine Learning](https://github.com/Rajat111062/Machine_Learning) — machine-learning experiments and notebooks.
+- [Case Studies](https://github.com/Rajat111062/Case-Studies) — analytical case studies.
+
+---
+
+⭐ Thanks for visiting my GitHub profile. Connect with me on [LinkedIn](https://www.linkedin.com/in/rajat-sahu-484329b1).
